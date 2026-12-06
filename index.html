@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隧道式洗车机喷淋覆盖仿真平台</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">💦</span>
+          <div>
+            <div class="brand-title">喷淋覆盖仿真</div>
+            <div class="brand-sub">隧道式自动洗车机</div>
+          </div>
+        </div>
+        <nav id="nav" class="nav"></nav>
+        <div class="sidebar-foot">
+          <div id="fps-badge" class="fps-badge" title="实时渲染帧率（通过过程目标 ≥ 45 FPS）">-- FPS</div>
+          <div class="db-state"><span id="db-dot" class="dot"></span><span id="db-text">IndexedDB 初始化中…</span></div>
+        </div>
+      </aside>
+      <main id="view" class="view"></main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

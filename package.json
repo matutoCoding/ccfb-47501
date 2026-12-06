@@ -1,0 +1,19 @@
+{
+  "name": "tunnel-wash-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "隧道式自动洗车机喷淋覆盖仿真 (WebGL2 + TypeScript)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/geometry.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~5.9.3",
+    "vite": "8.4.1"
+  }
+}
